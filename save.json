@@ -1,0 +1,14 @@
+{
+  "room": "start",
+  "inventory": [],
+  "won": false,
+  "door_open": false,
+  "rng": 123456789,
+  "room_items": {
+    "start": [
+      "rusty_key"
+    ],
+    "hall": [],
+    "vault": []
+  }
+}

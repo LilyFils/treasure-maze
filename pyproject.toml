@@ -1,0 +1,30 @@
+[tool.poetry]
+name = "project1_Filatova_M25_555"
+version = "0.1.0"
+description = "Treasure Maze console game"
+authors = ["Lily Filatova <LilFil69@gmail.com>"]
+
+packages = [{ include = "labyrinth_game" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.6.0"
+pytest = "^8.4.2"
+
+[tool.poetry.scripts]
+project = "labyrinth_game.main:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+exclude = ["venv", ".venv", "dist", "__pycache__"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = []

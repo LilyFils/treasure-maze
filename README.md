@@ -41,3 +41,8 @@ use rusty_key on treasure_chest
 
 poetry run ruff check .
 poetry run pytest -q
+
+## Демонстрация
+
+Запись полного цикла от запуска до победы:  
+(Asciinema недоступен на Windows. Все шаги запуска и прохождения приведены выше.)
